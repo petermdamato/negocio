@@ -1,0 +1,225 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  background: linear-gradient(145deg, var(--brand) 0%, #006286 42%, var(--brand-dark) 100%);
+  color: #fff;
+  padding: 2rem 1.25rem 2.25rem;
+}
+
+.heroInner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+}
+
+.heroText {
+  flex: 1 1 16rem;
+  min-width: min(100%, 18rem);
+  max-width: 36rem;
+}
+
+.kicker {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-wordmark);
+  font-weight: 700;
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: #fff;
+}
+
+.title {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-banner-hed);
+  font-weight: 600;
+  font-size: clamp(1.05rem, 2.1vw, 1.35rem);
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  font-variation-settings: 'opsz' 12;
+  text-wrap: balance;
+  color: rgba(255, 255, 255, 0.96);
+}
+
+.sub {
+  margin: 0;
+  font-family: var(--font-dek);
+  font-weight: 300;
+  font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+  line-height: 1.6;
+  letter-spacing: 0.015em;
+  opacity: 0.92;
+  max-width: 32em;
+}
+
+.heroArt {
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.heroArt img {
+  display: block;
+  filter: drop-shadow(0 12px 32px rgba(0, 0, 0, 0.25));
+}
+
+/* 2 : 1 — wide column + right rail; early access in rail sticks under viewport top while scrolling */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+  gap: 2rem 2.25rem;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 2.75rem;
+  align-items: start;
+  width: 100%;
+}
+
+.primaryCol {
+  min-width: 0;
+}
+
+.sidebar {
+  min-width: 0;
+}
+
+.stickySignup {
+  position: sticky;
+  top: 0.75rem;
+  z-index: 10;
+  max-height: calc(100vh - 1.25rem);
+  overflow-y: auto;
+  padding-bottom: 0.25rem;
+}
+
+.statsBand {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.35rem 1.2rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 12px rgba(19, 32, 34, 0.04);
+}
+
+.statsHeading {
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin: 0 0 1.35rem;
+  color: var(--brand-dark);
+}
+
+.statBlock {
+  margin-bottom: 1.65rem;
+  padding-left: 1.1rem;
+  border-left: 3px solid var(--accent);
+}
+
+.statBlock:last-child {
+  margin-bottom: 0;
+}
+
+.statLead {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-editorial);
+  font-weight: 400;
+  font-size: 1.18rem;
+  line-height: 1.58;
+  color: var(--text);
+  font-variation-settings: 'opsz' 14;
+}
+
+.citation {
+  margin: 0.45rem 0 0;
+  font-family: var(--font-cite);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--muted);
+  padding-left: 1.35rem;
+  text-indent: -1.35rem;
+  font-weight: 400;
+}
+
+.citation em {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.citeLink {
+  color: var(--brand-dark);
+  word-break: break-all;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.toolsIntro {
+  margin: 1.5rem 0 1.1rem;
+  font-family: var(--font-dek);
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: var(--muted);
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+}
+
+/* Tuition + negotiation: same width stack, mascot above card */
+.toolWrap {
+  position: relative;
+  width: 100%;
+  margin: 0 0 1.75rem;
+}
+
+.primaryCol > .toolWrap:last-of-type {
+  margin-bottom: 0;
+}
+
+.toolMascot {
+  display: block;
+  margin: 0 auto 0.5rem;
+  border-radius: 12px;
+}
+
+.footer {
+  padding: 1.1rem 1.25rem 1.75rem;
+  text-align: center;
+  font-family: var(--font-dek);
+  font-size: 0.8125rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.sep {
+  margin: 0 0.35rem;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    padding-top: 1.5rem;
+  }
+
+  .sidebar {
+    order: -1;
+  }
+
+  .stickySignup {
+    position: relative;
+    top: auto;
+    max-height: none;
+    overflow-y: visible;
+  }
+
+  .statsBand {
+    padding-top: 0;
+  }
+}

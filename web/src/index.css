@@ -1,0 +1,44 @@
+:root {
+  --brand: #007ba7;
+  --brand-dark: #005f82;
+  --accent: #4a8b9c;
+  --bg: #eef3f5;
+  --surface: #ffffff;
+  --text: #132022;
+  --muted: #5a6d72;
+  --border: #c8d8de;
+  --coach-bg: #0d1f24;
+  --coach-text: #f5fdff;
+
+  --font-wordmark: 'Outfit', system-ui, sans-serif;
+  --font-banner-hed: 'Source Serif 4', 'Georgia', serif;
+  --font-dek: 'DM Sans', system-ui, sans-serif;
+  --font-editorial: 'Newsreader', 'Georgia', 'Times New Roman', serif;
+  --font-cite: 'IBM Plex Serif', 'Georgia', serif;
+  --font-ui: 'DM Sans', system-ui, sans-serif;
+  --font-label: 'Outfit', system-ui, sans-serif;
+
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+  font-family: var(--font-ui);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--brand);
+}
+
+a:hover {
+  color: var(--brand-dark);
+}

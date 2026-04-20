@@ -1,0 +1,233 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.4rem 1.3rem;
+  max-width: 36rem;
+  margin: 0 auto 1.5rem;
+  box-shadow: 0 2px 12px rgba(19, 32, 34, 0.04);
+}
+
+.cardFill {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+}
+
+.cardTitle {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.lede {
+  margin: 0 0 1rem;
+  font-family: var(--font-dek);
+  font-size: 0.92rem;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 0.85rem;
+}
+
+.field label {
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.field input,
+.field textarea {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 400;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.field select {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 500;
+  min-height: 48px;
+  padding: 0.55rem 2.35rem 0.55rem 0.85rem;
+  border: 2px solid var(--brand);
+  border-radius: 12px;
+  background-color: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--brand-dark) 50%),
+    linear-gradient(135deg, var(--brand-dark) 50%, transparent 50%);
+  background-position: calc(100% - 1.1rem) calc(50% + 0.15rem), calc(100% - 0.75rem) calc(50% + 0.15rem);
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  outline: 2px solid rgba(0, 123, 167, 0.35);
+  outline-offset: 1px;
+}
+
+.bigInput {
+  font-family: var(--font-ui) !important;
+  font-size: 1.35rem !important;
+  font-weight: 600 !important;
+  font-variant-numeric: tabular-nums;
+  border-width: 2px !important;
+  border-color: var(--brand) !important;
+  border-radius: 12px !important;
+}
+
+.summary {
+  margin-top: 0.75rem;
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  background: linear-gradient(180deg, #fafcfd 0%, var(--surface) 100%);
+}
+
+.summaryLabel {
+  font-family: var(--font-label);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.summaryValue {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: 1.65rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  color: var(--brand);
+}
+
+.summarySub {
+  font-family: var(--font-dek);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.summarySub strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.presets button {
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--brand);
+  cursor: pointer;
+}
+
+.presets button:hover {
+  border-color: var(--brand);
+  background: rgba(0, 123, 167, 0.06);
+}
+
+.coach {
+  margin-top: 0.75rem;
+  padding: 1rem 1.05rem;
+  border-radius: 12px;
+  background: var(--coach-bg);
+}
+
+.coachLabel {
+  font-family: var(--font-label);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.coachBody {
+  margin: 0.5rem 0 0;
+  font-family: var(--font-dek);
+  font-size: 0.98rem;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--coach-text);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.submit {
+  margin-top: 0.5rem;
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.9rem 1rem;
+  border: none;
+  border-radius: 12px;
+  background: var(--brand);
+  color: #fff;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: var(--brand-dark);
+}
+
+.submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.formOk {
+  margin: 0.75rem 0 0;
+  font-family: var(--font-dek);
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.formError {
+  margin: 0.75rem 0 0;
+  font-family: var(--font-dek);
+  font-size: 0.9rem;
+  color: #b00020;
+}
